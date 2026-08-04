@@ -72,4 +72,4 @@ jobs:
             ${{ vars.DOCKERHUB_USERNAME }}/tp-msii-api:${{ steps.get_version.outputs.VERSION }}
             ${{ vars.DOCKERHUB_USERNAME }}/tp-msii-api:latest
 
-# Trigger commit
+# Trigger commit (final)
