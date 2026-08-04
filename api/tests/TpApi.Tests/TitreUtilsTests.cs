@@ -8,7 +8,7 @@ public class TitreUtilsTests
     [Fact]
     public void Normalise_Les_Espaces()
     {
-        Assert.Equal("faire le TP - ERREUR VOLONTAIRE", TitreUtils.Normaliser("  faire   le TP  "));
+        Assert.Equal("faire le TP", TitreUtils.Normaliser("  faire   le TP  "));
     }
 
     [Fact]
