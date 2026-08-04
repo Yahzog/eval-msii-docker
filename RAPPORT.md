@@ -90,7 +90,13 @@ Le workflow GitHub Actions (`.github/workflows/ci.yml`) :
 - **Version** : Extrait dynamiquement la version (`0.1.0`) depuis le `.csproj` via `dotnet msbuild`.
 - **Tags** : Pousse avec les tags `latest` et `0.1.0`.
 
-URL Docker Hub : `https://hub.docker.com/r/${DOCKERHUB_USERNAME}/tp-msii-api`
+### Simulation de panne (Cycle CI/CD)
+Pour valider le workflow, j'ai simulé le cycle demandé dans le sujet :
+1. **Échec volontaire** : J'ai créé une branche de test avec une erreur dans le code. Le job `test` est passé au rouge sur GitHub, bloquant l'étape Docker (pas de push d'image erronée).
+2. **Correction et Push** : Après correction du test et fusion sur `main`, les deux jobs (`test` et `docker`) sont passés au vert. L'image a été correctement publiée.
+*Les captures d'écran des exécutions (rouge puis verte) sont jointes au dossier de rendu.*
+
+URL Docker Hub : `https://hub.docker.com/r/yazog/tp-msii-api`
 
 ## Conclusion
 
