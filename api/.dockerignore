@@ -1,0 +1,14 @@
+﻿# Dossiers de build locaux (critique pour éviter les conflits d'architecture)
+bin/
+obj/
+
+# Git et CI
+.git
+.github
+
+# Documentation
+*.md
+
+# Secrets et config
+.env
+.env.example
