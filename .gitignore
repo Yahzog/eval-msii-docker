@@ -1,0 +1,13 @@
+.env
+
+# .NET
+bin/
+obj/
+*.user
+[Dd]ebug/
+[Rr]elease/
+
+# IDE
+.vs/
+.idea/
+.vscode/
