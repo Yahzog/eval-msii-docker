@@ -92,11 +92,12 @@ Le workflow GitHub Actions (`.github/workflows/ci.yml`) :
 
 ### Simulation de panne (Cycle CI/CD)
 Pour valider le workflow, j'ai simulé le cycle demandé dans le sujet :
-1. **Échec volontaire** : J'ai créé une branche de test avec une erreur dans le code. Le job `test` est passé au rouge sur GitHub, bloquant l'étape Docker (pas de push d'image erronée).
+1. **Échec volontaire** : Une branche de test a été créée avec une erreur dans le code. Le job `test` est passé au rouge sur GitHub, bloquant l'étape Docker (pas de push d'image erronée).
+   - ![Capture d'écran erreur volontaire](Screen%20erreur%20volontaire.jpg)
 2. **Correction et Push** : Après correction du test et fusion sur `main`, les deux jobs (`test` et `docker`) sont passés au vert. L'image a été correctement publiée.
-*Les captures d'écran des exécutions (rouge puis verte) sont jointes au dossier de rendu.*
+   - ![Capture d'écran erreur corrigée](screen%20erreur%20corrigée.jpg)
 
-URL Docker Hub : `https://hub.docker.com/r/yazog/tp-msii-api`
+URL Docker Hub : `https://hub.docker.com/r/yahzog/tp-msii-api`
 
 ## Conclusion
 
