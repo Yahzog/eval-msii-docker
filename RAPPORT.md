@@ -97,7 +97,7 @@ Pour valider le workflow, j'ai simulé le cycle demandé dans le sujet :
 2. **Correction et Push** : Après correction du test et fusion sur `main`, les deux jobs (`test` et `docker`) sont passés au vert. L'image a été correctement publiée.
    - ![Capture d'écran erreur corrigée](screen%20erreur%20corrigée.jpg)
 
-URL Docker Hub : `https://hub.docker.com/r/yahzog/tp-msii-api`
+URL Docker Hub : `https://hub.docker.com/r/yazog/tp-msii-api`
 
 ## Conclusion
 
